@@ -1,5 +1,7 @@
 
-#Kimdoyeon design idea sharing(
+#Kimdoyeon design idea sharing
+
+
 #1. about delivery system
 ![KakaoTalk_20200531_184722099](https://user-images.githubusercontent.com/64125735/83349346-38ed6200-a36f-11ea-828f-23649dfcbcb3.png)
 
