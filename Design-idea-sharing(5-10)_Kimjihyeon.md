@@ -1,3 +1,3 @@
 # Kimjihyeon design idea sharing
 
-<img src="/Users/gimjihyeon/Desktop/MP_design1"></img>
+![](https://github.com/zizi29028/HW/blob/master/MP_design1.png)
