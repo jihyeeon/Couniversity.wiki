@@ -1,5 +1,8 @@
 ## **5/10 Meeting - Design decision**
+Songyujin idea sharing
 
+<br>
+<br>
 #Main colors
 
 ![슬라이드1](https://user-images.githubusercontent.com/64126621/83360252-dfab2000-a3ba-11ea-8f84-b96edb03ebc2.PNG)
